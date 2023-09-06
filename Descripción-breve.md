@@ -1,0 +1,1 @@
+Para poder implementar el ETL de forma adecuada es necesario primero extraer la información necesaria, ya sea de proveedor, tipoTransaccion, movimiento o fecha. Luego, se realizan las transformaciones necesarias según indique. Por último, se cargan los datos transformados en la bodega de datos con los campos correspondientes
